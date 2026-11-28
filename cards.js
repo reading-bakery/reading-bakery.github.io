@@ -1336,11 +1336,17 @@ const recipes = [
    description: "Veggie • Mittel • 45 Min.",
    img: "/images/gulasch.png",
    url: "gulasch.html"
-  }, 
+  },
+  {
+   title: "Cremige Gnocchi-Pfanne mit braunen Linsen und Spinat",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/gnocchi-linsen-spinat.png",
+   url: "gnocchi-linsen-spinat.html"
+  },   
   {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
-   img: "/images/???.png",
+   img: "/images/.png",
    url: "???.html"
   },  
 ];
