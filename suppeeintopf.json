@@ -350,6 +350,16 @@
     "alt": "Wikingertopf"
 },
 {
+    "title": "Gulasch",
+    "category": "Suppe & Eintopf",
+    "tags": "Veggie • Mittel",
+    "time": "45 Min.",
+    "servings": "4 Personen",
+    "href": "gulasch.html",
+    "img": "/images/gulasch.png",
+    "alt": "Gulasch"
+},
+{
     "title": "Zwiebelsuppe",
     "category": "Suppe & Eintopf • Aus dem Ofen",
     "tags": "Veggie • Leicht",

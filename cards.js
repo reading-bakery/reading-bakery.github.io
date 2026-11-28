@@ -1332,6 +1332,12 @@ const recipes = [
    url: "blumenkohl-steak.html"
   },  
   {
+   title: "Gulasch",
+   description: "Veggie • Mittel • 45 Min.",
+   img: "/images/gulasch.png",
+   url: "gulasch.html"
+  }, 
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/???.png",
