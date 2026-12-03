@@ -1349,7 +1349,7 @@ const recipes = [
    img: "/images/kartoffel-bohnen-ajvar.png",
    url: "kartoffel-bohnen-ajvar.html"
   },  
- {
+  {
    title: "Aubergine Schnitzel",
    description: "Veggie • Leicht • 30 Min.",
    img: "/images/aubergine-schnitzel.png",
