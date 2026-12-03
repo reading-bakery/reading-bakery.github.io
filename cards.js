@@ -1344,7 +1344,7 @@ const recipes = [
    url: "gnocchi-linsen-spinat.html"
   },   
   {
-   title: "Kartoffel und Bohnen in Joghurt-Ajvar-Dip",
+   title: "Kartoffeln und Bohnen in Joghurt-Ajvar-Dip",
    description: "Veggie • Leicht • 50 Min.",
    img: "/images/kartoffel-bohnen-ajvar.png",
    url: "kartoffel-bohnen-ajvar.html"
