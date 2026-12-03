@@ -1344,6 +1344,12 @@ const recipes = [
    url: "gnocchi-linsen-spinat.html"
   },   
   {
+   title: "Kartoffel und Bohnen in Joghurt-Ajvar-Dip",
+   description: "Veggie • Leicht • 50 Min.",
+   img: "/images/kartoffel-bohnen-ajvar.png",
+   url: "kartoffel-bohnen-ajvar.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
