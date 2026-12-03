@@ -500,6 +500,16 @@
   "alt": "Flammkuchen Birne"
 },
 {
+    "title": "Aubergine Schnitzel",
+    "category": "Aus dem Ofen",
+    "tags": "Veggie • Leicht",
+    "time": "30 Min.",
+    "servings": "2 Personen",
+    "href": "aubergine-schnitzel.html",
+    "img": "/images/aubergine-schnitzel.png",
+    "alt": "Aubergine Schnitzel"
+},
+{
     "title": "Blumenkohl Steak",
     "category": "Aus dem Ofen",
     "tags": "Veggie • Leicht",
