@@ -381,15 +381,6 @@ p {
     cursor: pointer;
 }
 
-.intro-zufall {
-    font-family: Caveat Brush, sans-serif;
-    font-size: 2.5rem;
-    font-weight: 200;
-    margin-top: -20px;
-    margin-bottom: 20px;
-    padding-top: 0;
-}
-
 .explanation {
     font-family: "Roboto", serif;
     font-weight: 400;
@@ -423,22 +414,42 @@ footer {
     margin: 25px 0;
 }
 
-.reste-button {
-    padding: 14px 28px;
+.box-fundgrube {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 20px;
+    background: rgb(173, 193, 235);
+    border-radius: 8px;
+    font-size: 2rem;
     font-family: "Julius Sans One", serif;
     font-weight: bolder;
-    font-size: 1.4rem;
-    background-color: #6fb4b4;
-    color: black;
-    border: none;
-    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.reste-button:hover {
+.box-fundgrube:hover {
     transform: scale(1.03);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.reste-button {
+    padding: 0;
+    font-family: "Julius Sans One", serif;
+    font-weight: bolder;
+    font-size: 2rem;
+    background: transparent;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.icon-fundgrube {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
 }
 
 .reste-panel {
@@ -533,8 +544,6 @@ footer {
     line-height: 1.25;
     text-align: left;
 }
-
-
 
 .reste-panel .reste-match {
     margin: auto 0 0;
