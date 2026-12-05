@@ -350,6 +350,16 @@
     "alt": "Wikingertopf"
 },
 {
+    "title": "Pilzsuppe",
+    "category": "Suppe & Eintopf",
+    "tags": "Veggie/Fleisch • Leicht",
+    "time": "35 Min.",
+    "servings": "3 Personen",
+    "href": "pilzsuppe.html",
+    "img": "/images/pilzsuppe.png",
+    "alt": "Pilzsuppe"
+},
+{
     "title": "Gulasch",
     "category": "Suppe & Eintopf",
     "tags": "Veggie • Mittel",

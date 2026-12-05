@@ -1360,7 +1360,13 @@ const recipes = [
    description: "Veggie • Mittel • 50 Min.",
    img: "/images/kartoffel-brokkoli-kichererbsen.png",
    url: "kartoffel-brokkoli-kichererbsen.html"
-  }, 
+  },
+  {
+   title: "Pilzsuppe",
+   description: "Veggie/Fleisch • Leicht • 35 Min.",
+   img: "/images/pilzsuppe.png",
+   url: "pilzsuppe.html"
+  },   
   {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
