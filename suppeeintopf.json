@@ -120,6 +120,16 @@
     "servings": "4 Personen"
 },
 {
+    "title": "Grünkohl mit Kartoffeln und Räuchertofu",
+    "category": "Suppe & Eintopf",
+    "tags": "Veggie • Mittel",
+    "time": "60 Min.",
+    "servings": "2 Personen",
+    "href": "gruenkohleintopf.html",
+    "img": "/images/gruenkohleintopf.png",
+    "alt": "Grünkohl mit Kartoffeln und Räuchertofu"
+},
+{
     "href": "kaeselauchsuppe.html",
     "img": "/images/kaeselauchsuppe.png",
     "alt": "Käse-Lauch-Suppe",

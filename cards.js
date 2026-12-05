@@ -1374,6 +1374,12 @@ const recipes = [
    url: "gruenkohl-bohnen.html"
   }, 
   {
+   title: "Grünkohl mit Kartoffeln und Räuchertofu",
+   description: "Veggie • Mittel • 60 Min.",
+   img: "/images/gruenkohleintopf.png",
+   url: "gruenkohleintopf.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
