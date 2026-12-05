@@ -1356,6 +1356,12 @@ const recipes = [
    url: "aubergine-schnitzel.html"
   }, 
   {
+   title: "Kartoffel, Brokkoli & Kichererbsen auf Zitronen-Joghurt-Dip",
+   description: "Veggie • Mittel • 50 Min.",
+   img: "/images/kartoffel-brokkoli-kichererbsen.png",
+   url: "kartoffel-brokkoli-kichererbsen.html"
+  }, 
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
