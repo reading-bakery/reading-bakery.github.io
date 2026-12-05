@@ -78,10 +78,6 @@ function zeigeResteErgebnisse(trefferListe, eingabe) {
                     <a href="${rezept.url}" class="reste-link">
                         ${bildPfad ? `<img src="${bildPfad}" alt="${rezept.titel}" class="foodimg">` : ""}
                         <h3>${rezept.titel}</h3>
-                        <p class="reste-match">
-                            ${rezept.trefferAnzahl} von ${suchZutaten.length} Zutaten passen:
-                            ${rezept.treffer.join(", ")}
-                        </p>
                     </a>
                 </article>
             `;

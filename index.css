@@ -10,7 +10,6 @@
     font-style: normal;
 }
 
-
 .roboto-sc-regular {
     font-family: "Roboto", serif;
     font-weight: 400;
@@ -24,12 +23,10 @@
 }
 
 .caveat-brush-regular {
-  font-family: "Caveat Brush", cursive;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Caveat Brush", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
-
-
 
 body {
     font-family: "Roboto", serif;
@@ -55,20 +52,18 @@ body {
     margin-left: auto;
 }
 
-
 .grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr); 
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
-
 
 .logohome {
     color: black;
     text-decoration: none;
     font-family: "Amatic SC", serif;
     font-weight: bolder;
-    font-size: 27pt; 
+    font-size: 27pt;
     display: flex;
     height: 100%;
 }
@@ -77,40 +72,37 @@ body {
     display: flex;
 }
 
-
 .buttonzufall {
     display: inline-flex;           /* Text + Icon auf gleicher Höhe */
-    align-items: center;            
+    align-items: center;
     gap: 0.1rem;                   /* Abstand zwischen Text und Icon */
-    bottom: 20px;                   
-    right: 20px;                   
-    padding: 0.5rem 0.5rem;           /* Kombiniert beide Padding-Angaben */
-    height: auto;                   
+    bottom: 20px;
+    right: 20px;
+    padding: 0.5rem 0.5rem;        /* Kombiniert beide Padding-Angaben */
+    height: auto;
     border: none;
-    border-radius: 8px;             
+    border-radius: 8px;
     cursor: pointer;
-    z-index: 1000;                  /* über allen Elementen */
-    font-family: 'Julius Sans One', serif; 
+    z-index: 1000;                 /* über allen Elementen */
+    font-family: 'Julius Sans One', serif;
     font-weight: bolder;
     font-size: 1.5rem;
-    color: black;                   /* Textfarbe */
+    color: black;                  /* Textfarbe */
     margin-bottom: 15px;
     width: 50px;
     text-align: center;
     justify-content: center;
 }
 
-
-
 .buttonzufall svg {
-    vertical-align: middle;  /* Icons mittig zum Text */
-    margin-left: 0.1rem;     /* optional, Abstand zwischen Text und Icon */
+    vertical-align: middle;        /* Icons mittig zum Text */
+    margin-left: 0.1rem;           /* optional, Abstand zwischen Text und Icon */
 }
 
 #luckyZufall-2 {
-    position: fixed;       /* bleibt beim Scrollen an der Stelle */
-    bottom: 20px;           /* Abstand vom unteren Bildschirmrand */
-    right: 20px;            /* Abstand vom rechten Rand */
+    position: fixed;               /* bleibt beim Scrollen an der Stelle */
+    bottom: 20px;                  /* Abstand vom unteren Bildschirmrand */
+    right: 20px;                   /* Abstand vom rechten Rand */
     background-color: rgb(11, 106, 170);
     cursor: pointer;
     border-radius: 8px;
@@ -118,13 +110,13 @@ body {
     height: auto;
     padding: 10px;
     color: white;
-    z-index: 1000;          /* über allen anderen Elementen */
+    z-index: 1000;                 /* über allen anderen Elementen */
 }
 
 #backToTop {
-    position: fixed;       /* bleibt beim Scrollen an der Stelle */
-    bottom: 20px;           /* Abstand vom unteren Bildschirmrand */
-    right: 20px;            /* Abstand vom rechten Rand */
+    position: fixed;               /* bleibt beim Scrollen an der Stelle */
+    bottom: 20px;                  /* Abstand vom unteren Bildschirmrand */
+    right: 20px;                   /* Abstand vom rechten Rand */
     background-color: rgb(148, 55, 83);
     cursor: pointer;
     border-radius: 8px;
@@ -132,7 +124,7 @@ body {
     height: auto;
     padding: 10px;
     color: white;
-    z-index: 1000;          /* über allen anderen Elementen */
+    z-index: 1000;                 /* über allen anderen Elementen */
 }
 
 #luckyZufall:hover {
@@ -165,7 +157,7 @@ body {
     padding-top: 0;
     font-weight: bolder;
     font-size: 12pt;
-    border-radius: 8px;       
+    border-radius: 8px;
     margin-top: 5px;
 }
 
@@ -179,7 +171,7 @@ body {
 }
 
 .nav-links li {
-    position: relative; 
+    position: relative;
     padding: 0 20px;
     font-size: 13pt;
     text-align: left;
@@ -192,12 +184,12 @@ body {
     color: black;
     font-weight: 400;
 }
-  
+
 .cook-item {
-    display: none;  
+    display: none;
     position: absolute;
     background-color: whitesmoke;
-    z-index: 10; 
+    z-index: 10;
     left: 0;
     width: 150px;
     max-height: max-content;
@@ -210,8 +202,7 @@ body {
 .dropdown {
     position: relative;
     background-color: whitesmoke;
-
-}      
+}
 
 .dropdown-menu {
     position: absolute;
@@ -220,7 +211,7 @@ body {
     list-style: none;
     top: 150%;
     left: 0;
-    width: 150px; 
+    width: 150px;
 }
 
 .dropdown-menu li {
@@ -232,8 +223,8 @@ body {
 }
 
 .nav-links .dropdown-menu li a {
-    color: grey; 
-    font-weight: 400; 
+    color: grey;
+    font-weight: 400;
     padding: 0;
     margin: 0;
     text-decoration: none;
@@ -248,7 +239,7 @@ body {
 }
 
 .nav-links .dropdown:hover .dropdown-menu {
-    display: block; 
+    display: block;
 }
 
 .nav-links a:hover {
@@ -257,7 +248,7 @@ body {
 }
 
 .navbar.expanded {
-    height: 100px; 
+    height: 100px;
     transition: height 0.1s ease-in-out;
 }
 
@@ -274,7 +265,6 @@ h1 {
     font-size: 7rem;
 }
 
-
 p {
     padding: 0em;
     font-family: "Roboto", serif;
@@ -290,17 +280,17 @@ p {
 }
 
 .search-field {
-        border-top: none;
-        border-left: none;
-        border-right: none;
-        border-color: black;
-        font-size: 15pt;
-        justify-items: center;
-        font-family: "Roboto", serif;
-        cursor: pointer;
-        padding-left: 10px;
-        width: max-content;       
-}  
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-color: black;
+    font-size: 15pt;
+    justify-items: center;
+    font-family: "Roboto", serif;
+    cursor: pointer;
+    padding-left: 10px;
+    width: max-content;
+}
 
 .box1 {
     padding: 20px;
@@ -317,7 +307,7 @@ p {
     width: 50px;
     text-align: center;
     justify-content: center;
-    margin-bottom: 0.5px;          
+    margin-bottom: 0.5px;
     background: rgb(111, 180, 180);
 }
 
@@ -336,7 +326,7 @@ p {
     width: 50px;
     text-align: center;
     justify-content: center;
-    margin-bottom: 0.5px;          
+    margin-bottom: 0.5px;
     background: rgb(224, 224, 87);
 }
 
@@ -355,10 +345,9 @@ p {
     width: 50px;
     text-align: center;
     justify-content: center;
-    margin-bottom: 0.5px;          
+    margin-bottom: 0.5px;
     background: rgb(234, 145, 145);
 }
-
 
 .box4 {
     padding: 20px;
@@ -370,13 +359,12 @@ p {
     font-family: Julius Sans One, serif;
     font-weight: bolder;
 }
- 
 
 #salat-button {
     width: 50px;
     text-align: center;
     justify-content: center;
-    margin-bottom: 0.5px;          
+    margin-bottom: 0.5px;
     background: rgb(185, 128, 185);
 }
 
@@ -386,7 +374,6 @@ p {
     justify-content: center;   /* falls horizontal zentriert */
     gap: 0.5rem;               /* Abstand Text ↔ Icon */
 }
- 
 
 .box1:hover, .box2:hover, .box3:hover, .box4:hover {
     transform: scale(1.03);
@@ -419,7 +406,7 @@ p {
 }
 
 .break-mobile {
-    display: inline; /* Standard */
+    display: inline;            /* Standard */
 }
 
 footer {
@@ -496,13 +483,65 @@ footer {
     cursor: pointer;
 }
 
-.reste-results {
-    margin-top: 20px;
+.reste-panel .reste-results {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-auto-rows: 1fr !important;
+    gap: 20px !important;
+    margin-top: 20px !important;
+    align-items: stretch !important;
 }
 
-.reste-match {
-    font-size: 0.95rem;
+.reste-panel .reste-card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.reste-panel .reste-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.reste-panel .reste-card img,
+.reste-panel .reste-card .foodimg {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.reste-panel .reste-card h3 {
+    margin: 10px 0 6px;
+    font-size: 0.9rem;
+    font-family: "Julius Sans One", serif;
+    line-height: 1.25;
+    text-align: left;
+}
+
+
+
+.reste-panel .reste-match {
+    margin: auto 0 0;
+    padding-top: 8px;
+    font-size: 0.9rem;
     color: #333;
+    line-height: 1.3;
 }
 
 .reste-hinweis {
@@ -510,28 +549,30 @@ footer {
     color: #555;
 }
 
-
 @media (max-width: 1180px) {
-    
     .grid {
         grid-template-columns: repeat(4, 1fr);
-    }  
-
+    }
 }
 
 @media (max-width: 1024px) {
-    
     .grid {
         grid-template-columns: repeat(2, 1fr);
-    } 
+    }
 
+    .reste-panel .reste-results {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
 }
 
 @media (max-width: 768px) {
-    
     .grid {
         grid-template-columns: 1fr;
-    } 
+    }
+
+    .reste-panel .reste-results {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
 
     .navbar {
         margin: 0;
@@ -540,11 +581,10 @@ footer {
     }
 
     .navbar.expanded {
-        height: auto; 
+        height: auto;
         transition: height 0.1s ease-in-out;
     }
 
-   
     .nav-links {
         display: none;
         flex-direction: column;
@@ -573,10 +613,9 @@ footer {
 
     .dropdown-menu li {
         font-size: 13pt;
-        width: max-content; 
-        }            
+        width: max-content;
+    }
 
-  
     .toggle-button {
         display: flex;
     }
@@ -594,28 +633,26 @@ footer {
         font-size: 13pt;
     }
 
-    
     .logohome {
         color: black;
         text-decoration: none;
         font-family: "Amatic SC", serif;
         font-weight: bolder;
-        font-size: 16pt; 
+        font-size: 16pt;
         display: flex;
         height: auto;
     }
 
     .break-mobile {
-        display: block; /* Zeilenumbruch erzwingen */
-        margin-top: 0.2rem; /* optiona
-        l, Abstand nach oben */
+        display: block;            /* Zeilenumbruch erzwingen */
+        margin-top: 0.2rem;        /* optional, Abstand nach oben */
     }
 
     h1 {
         font-size: 50pt;
     }
 
-    .intro-zufall   {
+    .intro-zufall {
         font-family: Caveat Brush, sans-serif;
         font-size: 2rem;
         font-weight: normal;
@@ -627,15 +664,14 @@ footer {
         width: 50px;
         text-align: center;
         justify-content: center;
-        margin-bottom: 0.5px;                
+        margin-bottom: 0.5px;
     }
 
-    .zufallcontainer {  
+    .zufallcontainer {
         justify-content: center;
         align-items: center;
-        gap: 0.25rem;          /* Abstand zwischen Buttons verringert */
+        gap: 0.25rem;               /* Abstand zwischen Buttons verringert */
     }
-
 
     .explanation {
         font-family: "Roboto", serif;
@@ -647,5 +683,3 @@ footer {
         margin-bottom: 20px;
     }
 }
-    
-
