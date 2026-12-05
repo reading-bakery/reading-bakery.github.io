@@ -1368,6 +1368,12 @@ const recipes = [
    url: "pilzsuppe.html"
   },   
   {
+   title: "Grünkohl-Pfanne mit weißen Bohnen",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/gruenkohl-bohnen.png",
+   url: "gruenkohl-bohnen.html"
+  }, 
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
