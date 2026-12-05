@@ -73,11 +73,13 @@ function zeigeResteErgebnisse(trefferListe, eingabe) {
     container.innerHTML = trefferListe
         .map((rezept) => {
             const bildPfad = rezept.bild ? rezept.bild.replace(/^\/+/, "") : "";
+            const trefferText = rezept.treffer.join(", ");
             return `
                 <article class="card reste-card">
                     <a href="${rezept.url}" class="reste-link">
                         ${bildPfad ? `<img src="${bildPfad}" alt="${rezept.titel}" class="foodimg">` : ""}
                         <h3>${rezept.titel}</h3>
+                        <p class="reste-treffer">Zutat(en): ${trefferText}</p>
                     </a>
                 </article>
             `;
