@@ -432,6 +432,84 @@ footer {
     display: none;
 }
 
+.reste-bereich {
+    margin: 25px 0;
+}
+
+.reste-button {
+    padding: 14px 28px;
+    font-family: "Julius Sans One", serif;
+    font-weight: bolder;
+    font-size: 1.4rem;
+    background-color: #6fb4b4;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reste-button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.reste-panel {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.reste-label {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.reste-controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.reste-input {
+    min-width: 260px;
+    max-width: 450px;
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 1rem;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+.reste-suchen-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: "Julius Sans One", serif;
+    font-weight: bold;
+    background-color: #e0e057;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.reste-results {
+    margin-top: 20px;
+}
+
+.reste-match {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.reste-hinweis {
+    font-size: 1rem;
+    color: #555;
+}
+
 
 @media (max-width: 1180px) {
     

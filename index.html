@@ -33,6 +33,7 @@
     <script src="zufallbacken.js" defer></script>
     <script src="zufallsalat.js" defer></script>
     <script src="zufalldessert.js" defer></script>
+    <script src="reste-essen.js" defer></script>
 
 </head>
 
@@ -126,6 +127,31 @@
 
             
         </div>
+
+        <!-- Nach dem .grid und der .explanation in index.html: -->
+<div class="reste-bereich">
+    <button type="button" id="reste-button" class="reste-button">
+        Reste-Essen
+    </button>
+
+    <div id="reste-panel" class="reste-panel" hidden>
+        <label for="reste-input" class="reste-label">
+            Welche Zutaten hast du noch da? (mit Komma trennen, z. B. Zwiebel, Mozzarella, Knoblauch)
+        </label>
+        <div class="reste-controls">
+            <input
+                type="text"
+                id="reste-input"
+                class="reste-input"
+                placeholder="z. B. Kartoffeln, Kokosmilch, Tomatenmark"
+            >
+            <button type="button" id="reste-suchen-btn" class="reste-suchen-btn">
+                Rezepte finden
+            </button>
+        </div>
+        <div id="reste-results" class="grid2 reste-results"></div>
+    </div>
+</div>
 
             <p class="explanation">
                *Klick links auf eine Kategorie, um dich inspirieren zu lassen; <span class="break-mobile"></span>Klick rechts aufs Icon, um den Zufall entscheiden zu lassen; <span class="break-mobile"></span>Oder nimm einfach die Suche ganz oben.
