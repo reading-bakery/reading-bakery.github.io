@@ -160,6 +160,16 @@
   "alt": "Mediterrane Hackbällchen"
 },
 {
+    "title": "Rotkohlsuppe",
+    "category": "Suppe & Eintopf",
+    "tags": "Veggie • Leicht",
+    "time": "30 Min.",
+    "servings": "4 Personen",
+    "href": "rotkohlsuppe.html",
+    "img": "/images/rotkohlsuppe.png",
+    "alt": "Rotkohlsuppe"
+},
+{
     "href": "brokkolisuppe.html",
     "img": "images/brokkolisuppe.png",
     "alt": "Brokkolisuppe",

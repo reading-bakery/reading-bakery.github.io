@@ -1386,6 +1386,12 @@ const recipes = [
    url: "kichererbsen-suppe.html"
   },  
   {
+   title: "Rotkohlsuppe",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/rotkohlsuppe.png",
+   url: "rotkohlsuppe.html"
+  },   
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
