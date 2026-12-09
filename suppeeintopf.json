@@ -120,6 +120,16 @@
     "servings": "4 Personen"
 },
 {
+    "title": "Kichererbsen Suppe",
+    "category": "Suppe & Eintopf",
+    "tags": "Veggie • Leicht",
+    "time": "40 Min.",
+    "servings": "4 Personen",
+    "href": "kichererbsen-suppe.html",
+    "img": "/images/kichererbsen-suppe.png",
+    "alt": "Kichererbsen Suppe"
+},
+{
     "title": "Grünkohl mit Kartoffeln und Räuchertofu",
     "category": "Suppe & Eintopf",
     "tags": "Veggie • Mittel",

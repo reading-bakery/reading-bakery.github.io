@@ -1380,6 +1380,12 @@ const recipes = [
    url: "gruenkohleintopf.html"
   },  
   {
+   title: "Kichererbsen Suppe",
+   description: "Veggie • Leicht • 40 Min.",
+   img: "/images/kichererbsen-suppe.png",
+   url: "kichererbsen-suppe.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
