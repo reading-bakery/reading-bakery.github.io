@@ -147,24 +147,6 @@
                         </svg>
                     </span>
                 </div>
-
-                <div id="reste-panel" class="reste-panel" hidden>
-                    <label for="reste-input" class="reste-label">
-                        Was ist noch in meinem Kühlschrank? (mit Komma trennen)
-                    </label>
-                    <div class="reste-controls">
-                        <input
-                            type="text"
-                            id="reste-input"
-                            class="reste-input"
-                            placeholder="z. B. Kartoffeln, Kokosmilch, Tomatenmark"
-                        >
-                        <button type="button" id="reste-suchen-btn" class="reste-suchen-btn">
-                            Rezepte finden
-                        </button>
-                    </div>
-                    <div id="reste-results" class="grid2 reste-results"></div>
-                </div>
             </div>
 
             <div class="mealprep-bereich">
@@ -178,39 +160,57 @@
                         </svg>
                     </span>
                 </div>
-
-                <div id="mealprep-panel" class="mealprep-panel" hidden>
-                    <div class="mealprep-controls">
-                        <label for="mealprep-tage" class="mealprep-label">
-                            Tage:
-                            <select id="mealprep-tage" class="mealprep-select">
-                                <option value="2">2 Tage</option>
-                                <option value="3">3 Tage</option>
-                                <option value="4">4 Tage</option>
-                                <option value="5" selected>5 Tage</option>
-                                <option value="6">6 Tage</option>
-                                <option value="7">7 Tage</option>
-                            </select>
-                        </label>
-
-                        <label for="mealprep-ernaehrung" class="mealprep-label">
-                            Ernährung:
-                            <select id="mealprep-ernaehrung" class="mealprep-select">
-                                <option value="alle" selected>Alles</option>
-                                <option value="veggie">Veggie</option>
-                                <option value="fleisch">Mit Fleisch / Fisch</option>
-                            </select>
-                        </label>
-
-                        <button type="button" id="mealprep-generieren-btn" class="mealprep-generieren-btn">
-                            Plan erstellen
-                        </button>
-                    </div>
-
-                    <div id="mealprep-summary" class="mealprep-summary"></div>
-                    <div id="mealprep-results" class="mealprep-results"></div>
-                </div>
             </div>
+        </div>
+
+        <div id="reste-panel" class="reste-panel" hidden>
+            <label for="reste-input" class="reste-label">
+                Was ist noch in meinem Kühlschrank? (mit Komma trennen)
+            </label>
+            <div class="reste-controls">
+                <input
+                    type="text"
+                    id="reste-input"
+                    class="reste-input"
+                    placeholder="z. B. Kartoffeln, Kokosmilch, Tomatenmark"
+                >
+                <button type="button" id="reste-suchen-btn" class="reste-suchen-btn">
+                    Rezepte finden
+                </button>
+            </div>
+            <div id="reste-results" class="grid2 reste-results"></div>
+        </div>
+
+        <div id="mealprep-panel" class="mealprep-panel" hidden>
+            <div class="mealprep-controls">
+                <label for="mealprep-tage" class="mealprep-label">
+                    Tage:
+                    <select id="mealprep-tage" class="mealprep-select">
+                        <option value="2">2 Tage</option>
+                        <option value="3">3 Tage</option>
+                        <option value="4">4 Tage</option>
+                        <option value="5" selected>5 Tage</option>
+                        <option value="6">6 Tage</option>
+                        <option value="7">7 Tage</option>
+                    </select>
+                </label>
+
+                <label for="mealprep-ernaehrung" class="mealprep-label">
+                    Ernährung:
+                    <select id="mealprep-ernaehrung" class="mealprep-select">
+                        <option value="alle" selected>Alles</option>
+                        <option value="veggie">Veggie</option>
+                        <option value="fleisch">Mit Fleisch / Fisch</option>
+                    </select>
+                </label>
+
+                <button type="button" id="mealprep-generieren-btn" class="mealprep-generieren-btn">
+                    Plan erstellen
+                </button>
+            </div>
+
+            <div id="mealprep-summary" class="mealprep-summary"></div>
+            <div id="mealprep-results" class="mealprep-results"></div>
         </div>
 
            
