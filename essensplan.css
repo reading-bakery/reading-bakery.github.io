@@ -1,14 +1,32 @@
-.mealprep-bereich {
-    margin: 20px 0 25px;
+.aktionen-reihe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+    gap: 20px;
+    align-items: start;
+    margin: 25px 0;
 }
 
-.box-mealprep {
-    display: inline-flex;
-    align-items: baseline;
+.aktionen-reihe .reste-bereich,
+.aktionen-reihe .mealprep-bereich {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Beide Buttons immer auf exakt gleicher Höhe in Zeile 1 */
+.aktionen-reihe .box-fundgrube,
+.aktionen-reihe .box-mealprep {
+    grid-row: 1;
+    display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 0.5rem;
-    padding: 20px;
-    background: rgb(156, 198, 155);
+    gap: 0.6rem;
+    width: 100%;
+    height: 76px;
+    padding: 0 20px;
+    box-sizing: border-box;
     border-radius: 8px;
     font-size: 2rem;
     font-family: "Julius Sans One", serif;
@@ -18,8 +36,17 @@
     cursor: pointer;
 }
 
-.box-mealprep:hover {
-    transform: scale(1.03);
+.aktionen-reihe .box-fundgrube {
+    background: rgb(128, 160, 227);
+}
+
+.aktionen-reihe .box-mealprep {
+    background: rgb(156, 198, 155);
+}
+
+.aktionen-reihe .box-fundgrube:hover,
+.aktionen-reihe .box-mealprep:hover {
+    transform: scale(1.02);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
@@ -40,18 +67,25 @@
     align-items: center;
     justify-content: center;
     color: black;
-    transform: translateY(2px);
+    transform: translateY(1px);
 }
 
 .icon-mealprep svg {
-    width: 32px;
-    height: 32px;
+    width: 34px;
+    height: 34px;
     display: block;
 }
 
-.mealprep-panel {
-    margin-top: 20px;
+/* Geöffnete Panels immer in Zeile 2 über beide Spalten, ohne Buttons zu verschieben */
+.aktionen-reihe .reste-panel,
+.aktionen-reihe .mealprep-panel {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    max-width: none;
+    margin: 0;
     padding: 20px;
+    box-sizing: border-box;
     background-color: #fafafa;
     border-radius: 8px;
     border: 1px solid #e0e0e0;
@@ -89,7 +123,7 @@
     font-size: 1rem;
     font-family: "Julius Sans One", serif;
     font-weight: bold;
-    background-color: rgb(156, 198, 155);
+    background-color: #e0e057;
     color: black;
     border: none;
     border-radius: 6px;
@@ -223,15 +257,33 @@
 }
 
 @media (max-width: 768px) {
-    .mealprep-results {
+    .aktionen-reihe {
         grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
     }
 
-    .box-mealprep {
-        width: 100%;
-        box-sizing: border-box;
-        padding: 18px 20px;
+    .aktionen-reihe .box-fundgrube,
+    .aktionen-reihe .box-mealprep {
+        grid-column: 1;
+        grid-row: auto;
+        height: 64px;
+        padding: 0 20px;
         font-size: 1.8rem;
+    }
+
+    /* Auf dem Handy Panel direkt unter dem aktiven Button einordnen */
+    .aktionen-reihe .reste-panel {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .aktionen-reihe .mealprep-panel {
+        grid-column: 1;
+        grid-row: 4;
+    }
+
+    .mealprep-results {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .mealprep-button {

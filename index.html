@@ -133,84 +133,86 @@
 
         <br>
 
-        <!-- Nach dem .grid und der .explanation in index.html: -->
-        <div class="reste-bereich">
-    <div class="box-fundgrube">
-        <button type="button" id="reste-button" class="reste-button">
-            Fundgrube
-        </button>
+        <div class="aktionen-reihe">
+            <div class="reste-bereich">
+                <div class="box-fundgrube">
+                    <button type="button" id="reste-button" class="reste-button">
+                        Fundgrube
+                    </button>
 
-        <span class="icon-fundgrube" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" fill="currentColor" class="bi bi-bag-plus" viewBox="0 0 16 16">
-            <path fill-rule="evenodd" d="M8 7.5a.5.5 0 0 1 .5.5v1.5H10a.5.5 0 0 1 0 1H8.5V12a.5.5 0 0 1-1 0v-1.5H6a.5.5 0 0 1 0-1h1.5V8a.5.5 0 0 1 .5-.5"/>
-            <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
-            </svg>
-        </span>
-    </div>
+                    <span class="icon-fundgrube" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" fill="currentColor" class="bi bi-bag-plus" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M8 7.5a.5.5 0 0 1 .5.5v1.5H10a.5.5 0 0 1 0 1H8.5V12a.5.5 0 0 1-1 0v-1.5H6a.5.5 0 0 1 0-1h1.5V8a.5.5 0 0 1 .5-.5"/>
+                            <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+                        </svg>
+                    </span>
+                </div>
 
-    <div id="reste-panel" class="reste-panel" hidden>
-        <label for="reste-input" class="reste-label">
-            Was ist noch in meinem Kühlschrank? (mit Komma trennen)
-        </label>
-        <div class="reste-controls">
-            <input
-                type="text"
-                id="reste-input"
-                class="reste-input"
-                placeholder="z. B. Kartoffeln, Kokosmilch, Tomatenmark"
-            >
-            <button type="button" id="reste-suchen-btn" class="reste-suchen-btn">
-                Rezepte finden
-            </button>
+                <div id="reste-panel" class="reste-panel" hidden>
+                    <label for="reste-input" class="reste-label">
+                        Was ist noch in meinem Kühlschrank? (mit Komma trennen)
+                    </label>
+                    <div class="reste-controls">
+                        <input
+                            type="text"
+                            id="reste-input"
+                            class="reste-input"
+                            placeholder="z. B. Kartoffeln, Kokosmilch, Tomatenmark"
+                        >
+                        <button type="button" id="reste-suchen-btn" class="reste-suchen-btn">
+                            Rezepte finden
+                        </button>
+                    </div>
+                    <div id="reste-results" class="grid2 reste-results"></div>
+                </div>
+            </div>
+
+            <div class="mealprep-bereich">
+                <div class="box-mealprep">
+                    <button type="button" id="mealprep-button" class="mealprep-button">
+                        Essensplan
+                    </button>
+                    <span class="icon-mealprep" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/>
+                        </svg>
+                    </span>
+                </div>
+
+                <div id="mealprep-panel" class="mealprep-panel" hidden>
+                    <div class="mealprep-controls">
+                        <label for="mealprep-tage" class="mealprep-label">
+                            Tage:
+                            <select id="mealprep-tage" class="mealprep-select">
+                                <option value="2">2 Tage</option>
+                                <option value="3">3 Tage</option>
+                                <option value="4">4 Tage</option>
+                                <option value="5" selected>5 Tage</option>
+                                <option value="6">6 Tage</option>
+                                <option value="7">7 Tage</option>
+                            </select>
+                        </label>
+
+                        <label for="mealprep-ernaehrung" class="mealprep-label">
+                            Ernährung:
+                            <select id="mealprep-ernaehrung" class="mealprep-select">
+                                <option value="alle" selected>Alles</option>
+                                <option value="veggie">Veggie</option>
+                                <option value="fleisch">Mit Fleisch / Fisch</option>
+                            </select>
+                        </label>
+
+                        <button type="button" id="mealprep-generieren-btn" class="mealprep-generieren-btn">
+                            Plan erstellen
+                        </button>
+                    </div>
+
+                    <div id="mealprep-summary" class="mealprep-summary"></div>
+                    <div id="mealprep-results" class="mealprep-results"></div>
+                </div>
+            </div>
         </div>
-        <div id="reste-results" class="grid2 reste-results"></div>
-    </div>
-        </div>
 
-<div class="mealprep-bereich">
-    <div class="box-mealprep">
-        <button type="button" id="mealprep-button" class="mealprep-button">
-            Essensplan
-        </button>
-        <span class="icon-mealprep" aria-hidden="true">
-            <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" viewBox="0 0 16 16">
-                <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/>
-            </svg>
-        </span>
-    </div>
-
-    <div id="mealprep-panel" class="mealprep-panel" hidden>
-        <div class="mealprep-controls">
-            <label for="mealprep-tage" class="mealprep-label">
-                Tage:
-                <select id="mealprep-tage" class="mealprep-select">
-                    <option value="2">2 Tage</option>
-                    <option value="3">3 Tage</option>
-                    <option value="4">4 Tage</option>
-                    <option value="5" selected>5 Tage</option>
-                    <option value="6">6 Tage</option>
-                    <option value="7">7 Tage</option>
-                </select>
-            </label>
-
-            <label for="mealprep-ernaehrung" class="mealprep-label">
-                Ernährung:
-                <select id="mealprep-ernaehrung" class="mealprep-select">
-                    <option value="alle" selected>Ausgewogen (Alles)</option>
-                    <option value="veggie">Veggie</option>
-                    <option value="fleisch">Mit Fleisch / Fisch</option>
-                </select>
-            </label>
-
-            <button type="button" id="mealprep-generieren-btn" class="mealprep-generieren-btn">
-                Plan erstellen
-            </button>
-        </div>
-
-        <div id="mealprep-summary" class="mealprep-summary"></div>
-        <div id="mealprep-results" class="mealprep-results"></div>
-    </div>
-</div>
            
 
         <hr class="divider"> 

@@ -301,9 +301,11 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     toggleBox?.addEventListener("click", () => {
+        const restePanel = document.getElementById("reste-panel");
         if (!panel) return;
         const sollOeffnen = panel.hasAttribute("hidden");
         if (sollOeffnen) {
+            restePanel?.setAttribute("hidden", "");
             panel.removeAttribute("hidden");
             if (AKTUELLER_PLAN.length === 0 && ALLE_HAUPTGERICHTE.length > 0) {
                 planErstellen();

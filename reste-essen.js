@@ -88,15 +88,17 @@ function zeigeResteErgebnisse(trefferListe, eingabe) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    const toggleBtn = document.getElementById("reste-button");
+    const toggleBox = document.querySelector(".box-fundgrube");
     const panel = document.getElementById("reste-panel");
+    const mealprepPanel = document.getElementById("mealprep-panel");
     const input = document.getElementById("reste-input");
     const searchBtn = document.getElementById("reste-suchen-btn");
 
-    if (toggleBtn && panel) {
-        toggleBtn.addEventListener("click", () => {
+    if (toggleBox && panel) {
+        toggleBox.addEventListener("click", () => {
             const sollOeffnen = panel.hasAttribute("hidden");
             if (sollOeffnen) {
+                mealprepPanel?.setAttribute("hidden", "");
                 panel.removeAttribute("hidden");
                 input?.focus();
             } else {
