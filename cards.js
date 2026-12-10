@@ -1392,6 +1392,12 @@ const recipes = [
    url: "rotkohlsuppe.html"
   },   
   {
+   title: "Chili-Honig-Halloumi auf Ofengemüse",
+   description: "Veggie • Leicht • 45 Min.",
+   img: "/images/halloumi-ofengemuese.png",
+   url: "halloumi-ofengemuese.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
