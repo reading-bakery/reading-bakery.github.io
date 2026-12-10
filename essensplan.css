@@ -1,0 +1,245 @@
+.mealprep-bereich {
+    margin: 20px 0 25px;
+}
+
+.box-mealprep {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 20px;
+    background: rgb(156, 198, 155);
+    border-radius: 8px;
+    font-size: 2rem;
+    font-family: "Julius Sans One", serif;
+    font-weight: bolder;
+    line-height: 1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.box-mealprep:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.mealprep-button {
+    padding: 0;
+    font-family: "Julius Sans One", serif;
+    font-weight: bolder;
+    font-size: 2rem;
+    line-height: 1;
+    background: transparent;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.icon-mealprep {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    transform: translateY(2px);
+}
+
+.icon-mealprep svg {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+.mealprep-panel {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.mealprep-controls {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.mealprep-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    font-family: "Roboto", serif;
+    color: #222;
+}
+
+.mealprep-select {
+    padding: 9px 12px;
+    font-size: 1rem;
+    font-family: "Roboto", serif;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.mealprep-generieren-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-family: "Julius Sans One", serif;
+    font-weight: bold;
+    background-color: rgb(156, 198, 155);
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.mealprep-generieren-btn:hover {
+    opacity: 0.85;
+}
+
+.mealprep-summary {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.4;
+}
+
+.mealprep-results {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #d8d8d8;
+    align-items: stretch;
+}
+
+.mealprep-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.mealprep-tag-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    gap: 8px;
+}
+
+.mealprep-tag-label {
+    font-family: "Julius Sans One", serif;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #222;
+}
+
+.mealprep-swap-btn {
+    padding: 4px 9px;
+    font-size: 0.78rem;
+    font-family: "Roboto", serif;
+    background-color: #ececec;
+    color: #222;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.mealprep-swap-btn:hover {
+    background-color: #e0e057;
+    border-color: #bbb;
+}
+
+.mealprep-link {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    text-decoration: none;
+    color: inherit;
+}
+
+.mealprep-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.mealprep-card h3 {
+    margin: 10px 0 6px;
+    font-size: 1rem;
+    font-family: "Julius Sans One", serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    line-height: 1.25;
+    text-align: left;
+}
+
+.mealprep-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+.mealprep-badge {
+    font-size: 0.72rem;
+    font-family: "Roboto", serif;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background-color: #eef3ee;
+    color: #2f4f2f;
+}
+
+.mealprep-badge.fleisch {
+    background-color: #f7ebe8;
+    color: #6b2d23;
+}
+
+@media (max-width: 1024px) {
+    .mealprep-results {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .mealprep-results {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .box-mealprep {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 18px 20px;
+        font-size: 1.8rem;
+    }
+
+    .mealprep-button {
+        font-size: 1.8rem;
+    }
+
+    .icon-mealprep svg {
+        width: 28px;
+        height: 28px;
+    }
+}

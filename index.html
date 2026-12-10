@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="results.css">
     <link rel="stylesheet" href="cardszufall.css">
+    <link rel="stylesheet" href="essensplan.css">
 
     <!-- JavaScript (defer = lädt nach HTML) -->
     <script src="navbar.js" defer></script>
@@ -34,6 +35,7 @@
     <script src="zufallsalat.js" defer></script>
     <script src="zufalldessert.js" defer></script>
     <script src="reste-essen.js" defer></script>
+    <script src="essensplan.js" defer></script>
 
 </head>
 
@@ -165,6 +167,50 @@
     </div>
         </div>
 
+<div class="mealprep-bereich">
+    <div class="box-mealprep">
+        <button type="button" id="mealprep-button" class="mealprep-button">
+            Essensplan
+        </button>
+        <span class="icon-mealprep" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z"/>
+            </svg>
+        </span>
+    </div>
+
+    <div id="mealprep-panel" class="mealprep-panel" hidden>
+        <div class="mealprep-controls">
+            <label for="mealprep-tage" class="mealprep-label">
+                Tage:
+                <select id="mealprep-tage" class="mealprep-select">
+                    <option value="2">2 Tage</option>
+                    <option value="3">3 Tage</option>
+                    <option value="4">4 Tage</option>
+                    <option value="5" selected>5 Tage</option>
+                    <option value="6">6 Tage</option>
+                    <option value="7">7 Tage</option>
+                </select>
+            </label>
+
+            <label for="mealprep-ernaehrung" class="mealprep-label">
+                Ernährung:
+                <select id="mealprep-ernaehrung" class="mealprep-select">
+                    <option value="alle" selected>Ausgewogen (Alles)</option>
+                    <option value="veggie">Veggie</option>
+                    <option value="fleisch">Mit Fleisch / Fisch</option>
+                </select>
+            </label>
+
+            <button type="button" id="mealprep-generieren-btn" class="mealprep-generieren-btn">
+                Plan erstellen
+            </button>
+        </div>
+
+        <div id="mealprep-summary" class="mealprep-summary"></div>
+        <div id="mealprep-results" class="mealprep-results"></div>
+    </div>
+</div>
            
 
         <hr class="divider"> 
