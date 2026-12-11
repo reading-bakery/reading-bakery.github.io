@@ -1398,6 +1398,12 @@ const recipes = [
    url: "halloumi-ofengemuese.html"
   },  
   {
+   title: "Käseknödel mit Pilzragout",
+   description: "Veggie • Leicht • 45 Min.",
+   img: "/images/kaeseknoedel-pilzragout.png",
+   url: "kaeseknoedel-pilzragout.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
