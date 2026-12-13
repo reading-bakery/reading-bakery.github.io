@@ -1410,6 +1410,12 @@ const recipes = [
    url: "olivier.html"
   },  
   {
+   title: "Toskanische Bohnen-Pfanne",
+   description: "Veggie • Leicht • 25 Min.",
+   img: "/images/marry-me-beans.png",
+   url: "marry-me-beans.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
