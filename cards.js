@@ -1404,6 +1404,12 @@ const recipes = [
    url: "kaeseknoedel-pilzragout.html"
   },  
   {
+   title: "Olivier Salat",
+   description: "Veggie/Fleisch • Leicht • 50 Min.",
+   img: "/images/olivier.png",
+   url: "olivier.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
