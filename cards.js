@@ -1422,6 +1422,12 @@ const recipes = [
    url: "moehren-joghurt-dip.html"
   },
   {
+   title: "Tofu Wrap im Dürüm-Style",
+   description: "Veggie • Mittel • 25 Min.",
+   img: "/images/tofu-wrap.png",
+   url: "tofu-wrap.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
