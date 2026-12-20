@@ -1433,6 +1433,12 @@ const recipes = [
    img: "/images/.png",
    url: "???.html"
   },  
+  {
+   title: "Pinker Wintersalat",
+   description: "Veggie • Leicht • 25 Min.",
+   img: "/images/pinker-wintersalat.png",
+   url: "pinker-wintersalat.html"
+  },  
 ];
 
 
