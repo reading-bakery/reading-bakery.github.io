@@ -1416,6 +1416,12 @@ const recipes = [
    url: "marry-me-beans.html"
   },  
   {
+   title: "Ofen-Karotten auf Joghurt-Dip",
+   description: "Veggie • Leicht • 40 Min.",
+   img: "/images/moehren-joghurt-dip.png",
+   url: "moehren-joghurt-dip.html"
+  },
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
