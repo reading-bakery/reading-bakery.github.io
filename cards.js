@@ -1428,16 +1428,22 @@ const recipes = [
    url: "tofu-wrap.html"
   },  
   {
-   title: "???",
-   description: "Veggie • Leicht • 5 Min.",
-   img: "/images/.png",
-   url: "???.html"
-  },  
-  {
    title: "Pinker Wintersalat",
    description: "Veggie • Leicht • 25 Min.",
    img: "/images/pinker-wintersalat.png",
    url: "pinker-wintersalat.html"
+  },  
+  {
+   title: "Schichtdessert mit Weintrauben",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/schichtdessert-weintrauben.png",
+   url: "schichtdessert-weintrauben.html"
+  },  
+  {
+   title: "???",
+   description: "Veggie • Leicht • 5 Min.",
+   img: "/images/.png",
+   url: "???.html"
   },  
 ];
 

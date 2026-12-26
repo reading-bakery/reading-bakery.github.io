@@ -124,5 +124,23 @@
   "href": "apfeltaschen.html",
   "img": "/images/apfeltaschen.png",
   "alt": "Apfeltaschen"
+},
+{
+    "title": "Schichtdessert mit Weintrauben",
+    "tags": "Leicht ",
+    "time": "30 Min.",
+    "servings": "6 Personen",
+    "href": "schichtdessert-weintrauben.html",
+    "img": "/images/schichtdessert-weintrauben.png",
+    "alt": "Schichtdessert mit Weintrauben"
+},
+{
+    "title": "Rezept???",
+    "tags": "Mittel????",
+    "time": "??? Min.",
+    "servings": "?? Personen",
+    "href": "???.html",
+    "img": "/images/???.png",
+    "alt": "Rezept???"
 }
 ]
