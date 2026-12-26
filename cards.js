@@ -1435,16 +1435,22 @@ const recipes = [
   },  
   {
    title: "Schichtdessert mit Weintrauben",
-   description: "Leicht • 30 Min.",
+   description: "Veggie • Leicht • 30 Min.",
    img: "/images/schichtdessert-weintrauben.png",
    url: "schichtdessert-weintrauben.html"
   },
   {
    title: "Veganes Mousse au Chocolat",
-   description: "Leicht • 30 Min.",
+   description: "Veggie • Leicht • 30 Min.",
    img: "/images/mousse-au-chocolat-vegan.png",
    url: "mousse-au-chocolat-vegan.html"
   },    
+  {
+   title: "Rote Bete Dip",
+   description: "Veggie • Leicht • 20 Min.",
+   img: "/images/rote-bete-dip.png",
+   url: "rote-bete-dip.html"
+  },  
   {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
@@ -1452,7 +1458,6 @@ const recipes = [
    url: "???.html"
   },  
 ];
-
 
 
 
