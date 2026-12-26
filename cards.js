@@ -1452,6 +1452,12 @@ const recipes = [
    url: "rote-bete-dip.html"
   },  
   {
+   title: "Tomate-Mozzarella-Dip",
+   description: "Veggie • Leicht • 20 Min.",
+   img: "/images/tomate-mozzarella-dip.png",
+   url: "tomate-mozzarella-dip.html"
+  }, 
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
