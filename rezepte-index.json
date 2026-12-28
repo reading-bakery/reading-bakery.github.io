@@ -2496,6 +2496,20 @@
     ]
   },
   {
+    "titel": "Paprika Frischkäse Dip",
+    "url": "paprika-frischkaese-dip.html",
+    "bild": "images/paprika-frischkaese-dip.png",
+    "zutaten": [
+      "1 Knoblauchzehe",
+      "1 rote Paprika",
+      "200g Feta",
+      "200g Frischkäse",
+      "frischer Basilikum",
+      "½ TL Salz",
+      "¼ TL  Pfeffer"
+    ]
+  },
+  {
     "titel": "Paprika mit Bulgur",
     "url": "paprikabulgur.html",
     "bild": "images/paprikabulgur.png",
@@ -3810,6 +3824,18 @@
       "1 Knoblauchzehe",
       "Mozzarella, getrocknete Tomaten, saure Sahne und Knoblauch in einen Mixer geben und alles cremig pürieren.",
       "Den Dip abfüllen und in den Kühlschrank stellen."
+    ]
+  },
+  {
+    "titel": "Tomate Rucola Dip",
+    "url": "tomate-rucola-dip.html",
+    "bild": "images/tomate-rucola-dip.png",
+    "zutaten": [
+      "80g getrocknete Tomaten in Öl",
+      "40g Rucola",
+      "¾ TL Salz",
+      "¼ TL Cayenne Pfeffer",
+      "300g Frischkäse"
     ]
   },
   {
