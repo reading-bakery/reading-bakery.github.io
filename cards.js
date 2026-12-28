@@ -1452,10 +1452,22 @@ const recipes = [
    url: "rote-bete-dip.html"
   },  
   {
-   title: "Tomate-Mozzarella-Dip",
+   title: "Tomate Mozzarella Dip",
    description: "Veggie • Leicht • 20 Min.",
    img: "/images/tomate-mozzarella-dip.png",
    url: "tomate-mozzarella-dip.html"
+  }, 
+  {
+   title: "Tomate Rucola Dip",
+   description: "Veggie • Leicht • 15 Min.",
+   img: "/images/tomate-rucola-dip.png",
+   url: "tomate-rucola-dip.html"
+  },  
+  {
+   title: "Paprika Frischkaese Dip",
+   description: "Veggie • Leicht • 15 Min.",
+   img: "/images/paprika-frischkaese-dip.png",
+   url: "paprika-frischkaese-dip.html"
   }, 
   {
    title: "???",

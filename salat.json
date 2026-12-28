@@ -198,13 +198,31 @@
     "alt": "Roter Bete Dip"
 },
 {
-    "title": "Tomate-Mozzarella-Dip",
+    "title": "Tomate Mozzarella Dip",
     "tags": "Veggie • Leicht • 20 Min.",
     "time": "20 Min.",
     "servings": "1 Person",
     "href": "tomate-mozzarella-dip.html",
     "img": "/images/tomate-mozzarella-dip.png",
-    "alt": "Tomate-Mozzarella-Dip"
+    "alt": "Tomate Mozzarella Dip"
+},
+{
+    "title": "Tomate Rucola Dip",
+    "tags": "Veggie • Leicht",
+    "time": "15 Min.",
+    "servings": "8 Personen",
+    "href": "tomate-rucola-dip.html",
+    "img": "/images/tomate-rucola-dip.png",
+    "alt": "Tomate Rucola Dip"
+},
+{
+    "title": "Paprika Frischkäse Dip",
+    "tags": "Veggie • Leicht",
+    "time": "15 Min.",
+    "servings": "8 Personen",
+    "href": "paprika-frischkaese-dip.html",
+    "img": "/images/paprika-frischkaese-dip.png",
+    "alt": "Paprika Frischkäse Dip"
 },
 {
     "title": "Rezept???",
@@ -216,3 +234,4 @@
     "alt": "Rezept???"
 }
 ]
+
