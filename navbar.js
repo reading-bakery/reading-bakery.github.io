@@ -1,28 +1,54 @@
-document.addEventListener("DOMContentLoaded", function () {
-    const kochenLink = document.querySelector('.dropdown > a');
-    const cookItems = document.querySelectorAll('.cook-item');
-    const navbar = document.querySelector('.navbar');
+/**
+ * navbar.js - Lädt Navbar & Lucide Icons
+ */
 
-    kochenLink.addEventListener('click', function (event) {
-        event.preventDefault(); 
+async function initNavbar() {
+    const placeholder = document.getElementById('nav-placeholder');
+    if (!placeholder) return;
 
-        let isVisible = false; 
+    try {
+        const response = await fetch('navbar.html');
+        if (!response.ok) throw new Error('Navbar Datei fehlt');
+        
+        const html = await response.text();
+        placeholder.innerHTML = html;
 
-        cookItems.forEach(item => {
-            if (item.style.display === "block") {
-                item.style.display = "none";
-            } else {
-                item.style.display = "block";
-                isVisible = true; 
-            }
-        });
+        // 1. Lucide Icons rendern (WICHTIG!)
+        if (window.lucide) {
+            window.lucide.createIcons();
+        }
 
-        if (isVisible) {
-            navbar.classList.add('navbar-expanded');
+        // 2. Toggle Logik aktivieren
+        setupToggleLogic();
+
+    } catch (error) {
+        console.error("Fehler:", error);
+    }
+}
+
+function setupToggleLogic() {
+    const toggleBtn = document.getElementById('toggle-button');
+    const navLinks = document.getElementById('nav-links');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    if (!toggleBtn || !navLinks) return;
+
+    // Standardzustand für die Icons setzen
+    if (closeIcon) closeIcon.style.display = 'none';
+
+    toggleBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        
+        // Icons umschalten
+        if (navLinks.classList.contains('active')) {
+            menuIcon.style.display = 'none';
+            closeIcon.style.display = 'block';
         } else {
-            navbar.classList.remove('navbar-expanded');
+            menuIcon.style.display = 'block';
+            closeIcon.style.display = 'none';
         }
     });
-});
- 
+}
 
+document.addEventListener("DOMContentLoaded", initNavbar);
