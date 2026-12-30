@@ -1445,6 +1445,21 @@
     ]
   },
   {
+    "titel": "Hüttenkäse Taler",
+    "url": "huettenkaesetaler.html",
+    "bild": "images/huettenkaesetaler.png",
+    "zutaten": [
+      "200g Hüttenkäse",
+      "1 Ei",
+      "50g Reibekäse",
+      "90g Gemüse (z.B. Paprika, Zuchhini, Tomate)",
+      "30g gemahlene Haferflocken",
+      "1 TL italienische Kräuter",
+      "¼ TL Chiliflocken",
+      "Salz und Pfeffer"
+    ]
+  },
+  {
     "titel": "Inkasalat mit Avocado und Quinoa",
     "url": "inkasalat.html",
     "bild": "images/inkasalat.png",
@@ -3089,6 +3104,18 @@
       "25g Sonnenblumenkerne",
       "20g Olivenöl",
       "½ mittelgroße Zwiebel"
+    ]
+  },
+  {
+    "titel": "Rote Bete Chips",
+    "url": "rotebetechips.html",
+    "bild": "images/rotebetechips.png",
+    "zutaten": [
+      "4 rote Bete",
+      "2 EL Olivenöl",
+      "Salz und Pfeffer",
+      "Rosmarin",
+      "Paprikapulver"
     ]
   },
   {
