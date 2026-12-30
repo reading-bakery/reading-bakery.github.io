@@ -1470,6 +1470,18 @@ const recipes = [
    url: "paprika-frischkaese-dip.html"
   }, 
   {
+   title: "Hüttenkäse Taler",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/huettenkaesetaler.png",
+   url: "huettenkaesetaler.html"
+  },  
+  {
+   title: "Rote Bete Chips",
+   description: "Veggie • Leicht • 30 Min.",
+   img: "/images/rotebetechips.png",
+   url: "rotebetechips.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",

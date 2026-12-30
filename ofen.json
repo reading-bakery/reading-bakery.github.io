@@ -40,6 +40,16 @@
   "alt": "Gefüllte Champignons"
 },
 {
+    "title": "Hüttenkäse Taler",
+    "category": "Aus dem Ofen",
+    "tags": "Veggie • Leicht",
+    "time": "30 Min.",
+    "servings": "2 Personen",
+    "href": "huettenkaesetaler.html",
+    "img": "/images/huettenkaesetaler.png",
+    "alt": "Hüttenkäse Tale"
+},
+{
   "title": "Kabeljau in Senfsauce",
   "category": "Aus dem Ofen",
   "tags": "Fisch • Mittel",
