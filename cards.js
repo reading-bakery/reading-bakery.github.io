@@ -1494,6 +1494,12 @@ const recipes = [
    url: "baba-ganoush.html"
   },  
   {
+   title: "Auberginen Feta Dip",
+   description: "Veggie • Leicht • 45 Min.",
+   img: "/images/auberginen-feta-dip.png",
+   url: "auberginen-feta-dip.html"
+  }, 
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
