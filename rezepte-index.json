@@ -214,6 +214,21 @@
     ]
   },
   {
+    "titel": "Baba Ganoush",
+    "url": "baba-ganoush.html",
+    "bild": "images/baba-ganoush.png",
+    "zutaten": [
+      "2 kleine Auberginen",
+      "2 EL Olivenöl",
+      "1 Knoblauchzehe",
+      "1-2 EL Tahin/Sesampaste",
+      "½ Zitrone",
+      "1 TL Kreuzkümmel",
+      "1 EL geröstetes Sesamöl",
+      "Salz"
+    ]
+  },
+  {
     "titel": "Bananenbrot",
     "url": "bananenbrot.html",
     "bild": "images/bananenbrot.png",
