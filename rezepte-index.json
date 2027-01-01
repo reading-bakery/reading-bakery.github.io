@@ -441,6 +441,20 @@
     ]
   },
   {
+    "titel": "Brokkoli-Käse Bites",
+    "url": "brokkoli-bites.html",
+    "bild": "images/brokkoli-bites.png",
+    "zutaten": [
+      "150g Brokkoli",
+      "50g Haferflocken",
+      "2 Knoblauchzehen",
+      "1 Frühlingszwiebel",
+      "40g geriebener Käse",
+      "1 Ei",
+      "Salz und Pfeffer"
+    ]
+  },
+  {
     "titel": "Brokkolisuppe",
     "url": "brokkolisuppe.html",
     "bild": "images/brokkolisuppe.png",
