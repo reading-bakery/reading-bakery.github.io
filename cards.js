@@ -1488,6 +1488,12 @@ const recipes = [
    url: "brokkoli-bites.html"
   },  
   {
+   title: "Baba Ganoush",
+   description: "Veggie • Mittel • 50 Min.",
+   img: "/images/baba-ganoush.png",
+   url: "baba-ganoush.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
