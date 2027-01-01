@@ -194,6 +194,20 @@
     ]
   },
   {
+    "titel": "Auberginen Feta Dip",
+    "url": "auberginen-feta-dip.html",
+    "bild": "images/auberginen-feta-dip.png",
+    "zutaten": [
+      "250g Auberginen",
+      "1 Knoblauchzehe",
+      "50g getrocknete Tomaten in Öl aus dem Glas",
+      "100g Feta",
+      "100g Frischkäse",
+      "Salz und Pfeffer",
+      "Oregano"
+    ]
+  },
+  {
     "titel": "Auberginen-Curry mit Joghurtsauce",
     "url": "auberginencurry.html",
     "bild": "images/aubergerinencurry.png",
