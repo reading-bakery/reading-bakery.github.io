@@ -1482,6 +1482,12 @@ const recipes = [
    url: "rotebetechips.html"
   },  
   {
+   title: "Brokkoli-Käse Bites",
+   description: "Veggie • Leicht • 45 Min.",
+   img: "/images/brokkoli-bites.png",
+   url: "brokkoli-bites.html"
+  },  
+  {
    title: "???",
    description: "Veggie • Leicht • 5 Min.",
    img: "/images/.png",
